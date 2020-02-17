@@ -6,8 +6,8 @@
 
 -   [Add-on suggestions](https://github.com/blutec-dev/Mystec/wiki/Addons)
 
-    -   [Texture packs](https://github.com/blutec-dev/Mystec/wiki/Addons#texture-packs)
+    -   [texture packs](https://github.com/blutec-dev/Mystec/wiki/Addons#texture-packs)
 
-    -   [Peaceful mode](https://github.com/blutec-dev/Mystec/wiki/Addons#peaceful-mode)
+    -   [peaceful mode](https://github.com/blutec-dev/Mystec/wiki/Addons#peaceful-mode)
 
-    -   [Miscellaneous](https://github.com/blutec-dev/Mystec/wiki/Addons#miscellaneous)
+    -   [miscellaneous](https://github.com/blutec-dev/Mystec/wiki/Addons#miscellaneous)
