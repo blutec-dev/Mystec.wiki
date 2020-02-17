@@ -23,4 +23,4 @@
 -   World generation: Biome Bundle (OTG).
 
 -   Play on Easy mode for pseudo-peaceful mode with mob drops (mobs will never
-    attack you), thanks to Apathetic Mobs mod. For playing on Peaceful mode, check [add-ons](https://github.com/blutec-dev/Mystec/wiki/Add-ons).
+    attack you), thanks to Apathetic Mobs mod. For playing on Peaceful mode, check [add-ons](https://github.com/blutec-dev/Mystec/wiki/Addons).
