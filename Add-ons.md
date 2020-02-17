@@ -1,6 +1,6 @@
-**Add-on suggestions**
+**Suggestions for add-ons**
 
-Texture packs:
+_Texture packs:_
 
 -   Antique Atlas Extra - colored texture pack (by Golrith), check [Antique Atlas](https://www.curseforge.com/minecraft/mc-mods/antique-atlas)' description for download link and see readme file in the zip for installation instructions.
 
@@ -8,7 +8,7 @@ Texture packs:
     Mobs](https://www.curseforge.com/minecraft/texture-packs/journey-map-mobs)
     (by CrimsonFluff), adds extra mob icons to Journey Map.
 
-Peaceful mode:
+_Peaceful mode:_
 
 -   [Hunger in
     Peace](https://www.curseforge.com/minecraft/mc-mods/hunger-in-peace) (by
@@ -17,7 +17,7 @@ Peaceful mode:
 -   [Peaceful+](https://www.curseforge.com/minecraft/mc-mods/peaceful-mod) (by
     wallaby), get items which are unobtainable on Peaceful mode.
 
-Miscellaneous:
+_Miscellaneous:_
 
 -   [Controllable](https://www.curseforge.com/minecraft/mc-mods/controllable)
     (by MrCrayfish), adds the ability to use a controller to play Minecraft.
