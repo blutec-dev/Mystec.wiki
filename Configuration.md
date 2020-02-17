@@ -1,4 +1,4 @@
-Besides oregen configuration (see [Installation](https://github.com/blutec-dev/Mystec/wiki/Installation)) I've made these personal config changes:
+Besides oregen configuration (see [installation](https://github.com/blutec-dev/Mystec/wiki/Installation)) I've made these personal config changes:
 
 
 -   _betterfoliage:_ enabled shallowWater [coral], reduced chance to 0.01
